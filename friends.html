@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages From Friends</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="friendsMusic" loop>
+    <source src="assets/music/party-song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-toggle party-toggle"
+    id="friendsMusicToggle"
+    onclick="toggleFriendsMusic()"
+    aria-label="Toggle party music">
+
+    <span id="friendsMusicIcon">🪩</span>
+</button>
+
+    <main class="friends-page">
+
+        <h1 class="friends-heading">VIRTUAL HOUEPARTY</h1>
+
+        <section class="friends-layout">
+
+            <!-- ROW 1 -->
+            <div class="friends-row">
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/friend1.jpeg" alt="Friend 1">
+                        </div>
+                        <div class="memory-back">
+                            <p>Message from friend 1 goes here!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/manska.jpeg" alt="Friend 2">
+                        </div>
+                        <div class="memory-back">
+                            <p>Happiest 21st to my favourite party animal, love you loads🤪</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/friend3.jpeg" alt="Friend 3">
+                        </div>
+                        <div class="memory-back">
+                            <p>Message from friend 3 goes here!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/sudeshna.jpeg" alt="Friend 4">
+                        </div>
+                        <div class="memory-back">
+                            <p>Happy birthday, I hope all your dreams come true, lots of love!!!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/jaini.jpg" alt="Friend 5">
+                        </div>
+                        <div class="memory-back">
+                            <p>2 wackier parties & sluttier corsets,u ma wild chld n I luv u 4 tat, happy 21 to this bad b😝</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ROW 2 -->
+            <div class="friends-row">
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/mitali.JPG" alt="Friend 6">
+                        </div>
+                        <div class="memory-back">
+                            <p>Finally we can go to Bob’s noww!😂🍻</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/Soham.jpeg" alt="Friend 7">
+                        </div>
+                        <div class="memory-back">
+                            <p>Happy Birthdayy Rituu🍾!! From 4th grade to hosting crazy houseparties, Enjoy and gbu!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/friend8.jpeg" alt="Friend 8">
+                        </div>
+                        <div class="memory-back">
+                            <p>Message from friend 8 goes here!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/Saachi.jpg" alt="Friend 9">
+                        </div>
+                        <div class="memory-back">
+                            <p>HAPPY BDAY AKKA! love u soo much❤️ always dream big. ur very funny pls dont go bald:)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/john.jpg" alt="Friend 10">
+                        </div>
+                        <div class="memory-back">
+                            <p>happy bday ritu me and your cheers treat when😛</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ROW 3 -->
+            <div class="friends-row">
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/Anushka.jpeg" alt="Friend 11">
+                        </div>
+                        <div class="memory-back">
+                            <p>happy birthday and yes im friends with you only for your body🤤 (especially babbe)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/Samiksha.JPG" alt="Friend 12">
+                        </div>
+                        <div class="memory-back">
+                            <p>Here’s to more shots, more parties, and more crazy scenes together!😂❤️</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/Shriyans.jpeg" alt="Friend 13">
+                        </div>
+                        <div class="memory-back">
+                            <p>cheers ritu, anvi told to make it exactly 10 words</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/milo.jpeg" alt="Friend 14">
+                        </div>
+                        <div class="memory-back">
+                            <p>meow meow meow!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="memory-tile" onclick="flipCard(this)">
+                    <div class="memory-card-inner">
+                        <div class="memory-front">
+                            <img src="assets/friends/friend15" alt="Friend 15">
+                        </div>
+                        <div class="memory-back">
+                            <p>Message from friend 15 goes here!</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <a href="index.html" class="back-button">BACK TO HOME</a>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

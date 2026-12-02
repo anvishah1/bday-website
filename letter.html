@@ -15,6 +15,17 @@
 
 <body>
 
+
+<!-- Background Music -->
+<audio id="letterMusic" loop>
+    <source src="assets/music/sad-song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-toggle" id="letterMusicToggle"
+    onclick="toggleLetterMusic()" aria-label="Toggle music">
+    <span id="letterMusicIcon">♫</span>
+</button>
+
     <main class="letter-page">
 
         <div class="letter-scroll">
@@ -44,6 +55,6 @@
         <a href="index.html" class="back-button">BACK TO HOME</a>
 
     </main>
-
+    <script src="js/script.js"></script>
 </body>
 </html>

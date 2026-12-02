@@ -698,7 +698,7 @@ main.friends-page {
     align-items: center;
     justify-content: center;
 
-    background: var(--dark-pink);
+    background: var(--);
     color: var(--dark-brown);
 
     border: 4px solid var(--dark-brown);

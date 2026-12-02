@@ -1,0 +1,588 @@
+
+/* =========================================
+   1. GLOBAL COLOURS
+========================================= */
+
+:root {
+    --pink: #F6B6CE;
+    --dark-pink: #E987B2;
+    --brown: #754454;
+    --dark-brown: #573344;
+    --cream: #FFF1E6;
+}
+
+
+/* =========================================
+   2. GLOBAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: "Press Start 2P", cursive;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    background-color: var(--pink);
+
+    background-image: url("../assets/cheetah-bg.jpg");
+
+    /* Zoom out the pattern */
+    background-size: 1000px auto;
+
+    background-position: center center;
+    background-repeat: repeat;
+    background-attachment: fixed;
+
+    color: var(--dark-brown);
+}
+
+
+/* =========================================
+   3. GLOBAL PAGE LAYOUT
+========================================= */
+
+main {
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+
+/* =========================================
+   4. HOMEPAGE BIRTHDAY BOX
+========================================= */
+
+.birthday-box {
+    width: min(85%, 600px);
+
+    background-color: var(--cream);
+
+    border: 5px solid var(--dark-brown);
+
+    padding: 32px 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 10px 10px 0px var(--dark-brown);
+
+    gap: 18px;
+}
+
+/* =========================================
+   5. CAKE IMAGE
+========================================= */
+
+.cake-sprite {
+    width: 200px;
+    max-width: 70%;
+    height: auto;
+
+    display: block;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   6. BIRTHDAY HEADING
+========================================= */
+
+.birthday-box h1 {
+    font-family: "Press Start 2P", cursive;
+
+    font-size: clamp(18px, 4vw, 30px);
+
+    line-height: 1.8;
+
+    color: var(--dark-brown);
+}
+
+
+/* =========================================
+   7. BIRTHDAY WISH
+========================================= */
+
+.birthday-box p {
+    font-size: 13px;
+    line-height: 2;
+
+    color: var(--brown);
+}
+
+
+/* =========================================
+   8. NAVIGATION BUTTONS
+========================================= */
+
+.birthday-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 18px;
+
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   9. PIXEL BUTTON DESIGN
+========================================= */
+
+.pixel-button {
+    display: inline-block;
+
+    padding: 18px 20px;
+
+    background-color: var(--dark-pink);
+
+    border: 3px solid var(--dark-brown);
+
+    color: var(--dark-brown);
+
+    text-decoration: none;
+
+    font-family: "Press Start 2P", cursive;
+    font-size: 10px;
+
+    box-shadow: 5px 5px 0px var(--dark-brown);
+
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+
+/* Button hover */
+
+.pixel-button:hover {
+    transform: translate(3px, 3px);
+
+    box-shadow: 2px 2px 0px var(--dark-brown);
+
+    background-color: var(--pink);
+}
+
+
+/* Button press */
+
+.pixel-button:active {
+    transform: translate(5px, 5px);
+
+    box-shadow: none;
+}
+
+
+/* =========================================
+   10. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .birthday-box {
+        padding: 30px 18px;
+        gap: 18px;
+    }
+
+    .cake-sprite {
+        width: 145px;
+    }
+
+    .birthday-box p {
+        font-size: 10px;
+    }
+
+    .birthday-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .pixel-button {
+        width: 100%;
+        font-size: 9px;
+    }
+}
+
+
+.memory-layout {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.memory-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    justify-items: center;
+    align-items: center;
+}
+
+.memory-tile {
+    width: 25vw;
+    height: 25vw;
+    max-width: 180px;
+    max-height: 180px;
+    background: var(--cream);
+    border: 5px solid var(--dark-brown);
+    box-shadow: 6px 6px 0 var(--dark-brown);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.middle-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+}
+
+
+/* MEMORY LANE PAGE */
+
+main.memories-page {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* MEMORY LANE LAYOUT */
+
+
+/* MEMORY LANE PAGE */
+
+main.memories-page {
+    width: 100%;
+    height: 100svh;
+    min-height: 100svh;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Overall layout */
+
+.memory-layout {
+    width: 100%;
+    flex: 1;
+
+    display: grid;
+    grid-template-rows: 1fr 1.33fr 1fr;
+    gap: 12px;
+
+    min-height: 0;
+}
+
+/* Top and bottom rows */
+
+.memory-row {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 8px;
+    align-items: center;
+}
+
+/* Photo tiles */
+
+.memory-tile {
+    width: 100%;
+    height: 25vh;
+
+    background: var(--cream);
+    border: 5px solid var(--dark-brown);
+    box-shadow: 6px 6px 0 var(--dark-brown);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Middle row */
+
+.middle-row {
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 12px;
+}
+
+.middle-row .memory-tile,
+.character-tile {
+    width: 100%;
+    height: 33vh;
+}
+
+/* Centre tile */
+
+.character-tile {
+    background: var(--cream);
+    border: 5px solid var(--dark-brown);
+    box-shadow: 6px 6px 0 var(--dark-brown);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+/* Back button */
+
+.back-button {
+    flex-shrink: 0;
+    margin-top: 12px;
+}
+
+
+/* PHOTO IMAGES */
+
+.memory-tile {
+    overflow: hidden;
+    padding: 0;
+}
+
+.memory-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* CENTRAL CHARACTER */
+
+.character-tile {
+    background: var(--cream);
+    overflow: hidden;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.character-tile img {
+    width: 90%;
+    height: 75%;
+    object-fit: contain;
+    display: block;
+}
+
+.character-tile p {
+    font-family: "Press Start 2P", cursive;
+    font-size: clamp(5px, 1.2vw, 10px);
+    text-align: center;
+    color: var(--dark-brown);
+}
+
+
+/* FLIP CARD */
+
+.memory-tile {
+    perspective: 1000px;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.memory-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+}
+
+/* Flip when clicked */
+
+.memory-tile.flipped .memory-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front and back */
+
+.memory-front,
+.memory-back {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    border: 5px solid var(--dark-brown);
+    box-shadow: 6px 6px 0 var(--dark-brown);
+
+    background: var(--cream);
+}
+
+/* Photo side */
+
+.memory-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Caption side */
+
+.memory-back {
+    transform: rotateY(180deg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px;
+    text-align: center;
+
+    font-size: clamp(8px, 1vw, 12px);
+    line-height: 2;
+    color: var(--dark-brown);
+}
+
+
+/* =========================================
+   LETTER PAGE
+========================================= */
+
+main.letter-page {
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 20px;
+    gap: 25px;
+}
+
+/* THE PAPER SCROLL */
+
+.letter-scroll {
+    position: relative;
+
+    width: min(750px, 90%);
+    min-height: 65vh;
+
+    background: #FFFDF8;
+
+    border-left: 12px solid #E8DCCB;
+    border-right: 12px solid #E8DCCB;
+
+    padding: 55px 60px;
+
+    box-shadow:
+        8px 8px 0 var(--dark-brown),
+        0 0 25px rgba(87, 51, 68, 0.15);
+}
+
+/* Rolled top and bottom edges */
+
+.letter-scroll::before,
+.letter-scroll::after {
+    content: "";
+    position: absolute;
+
+    left: -18px;
+    width: calc(100% + 36px);
+    height: 18px;
+
+    background: #E8DCCB;
+    border: 3px solid var(--dark-brown);
+
+    box-shadow: 3px 3px 0 var(--dark-brown);
+}
+
+.letter-scroll::before {
+    top: -9px;
+}
+
+.letter-scroll::after {
+    bottom: -9px;
+}
+
+/* LETTER CONTENT */
+
+.letter-content {
+    width: 100%;
+    color: var(--dark-brown);
+}
+
+.letter-content h1 {
+    font-size: clamp(14px, 2vw, 20px);
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 40px;
+}
+
+.letter-text {
+    font-family: "Press Start 2P", cursive;
+    font-size: 12px;
+    line-height: 2;
+    color: #573F3B;
+}
+
+.letter-text p {
+    margin-bottom: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .letter-scroll {
+        width: 95%;
+        padding: 35px 25px;
+    }
+
+    .letter-text {
+        font-size: 14px;
+    }
+}
